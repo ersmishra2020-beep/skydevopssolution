@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pushpa Dental Clinic</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+        }
+
+        header {
+            background-color: #2a7fba;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1c5d8c;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #2a7fba;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1c5d8c;
+        }
+
+        footer {
+            background-color: #2a7fba;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Pushpa Dental Clinic</h1>
+    <p>Your Smile, Our Priority</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Doctors</a>
+    <a href="#">Appointment</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Us</h2>
+        <p>We provide high-quality dental care with modern equipment and experienced professionals.</p>
+    </div>
+
+    <div class="card">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Teeth Cleaning</li>
+            <li>Root Canal Treatment</li>
+            <li>Dental Implants</li>
+            <li>Cosmetic Dentistry</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Our Doctors</h2>
+        <ul>
+            <li><strong>Dr. Somesh Chowdhary</strong> – Senior Dental Surgeon</li>
+            <li><strong>Dr. Gautami Chowdhary</strong> – Cosmetic Dentist</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Book Appointment</h2>
+
+        <form action="https://formspree.io/f/xlgoykyr" method="POST">
+            
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone:</label>
+            <input type="text" name="phone" required>
+
+            <label>Message:</label>
+            <textarea name="message" required></textarea>
+
+            <br><br>
+            <button type="submit">Book Appointment</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Pushpa Dental Clinic</p>
+</footer>
+
+</body>
+</html>
